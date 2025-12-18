@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Instagram Callback</title>
+<script>
+const params = new URLSearchParams(window.location.search);
+const code = params.get('code');
+const error = params.get('error');
+if (code) { window.location.href = `virality://oauth/callback?code=${encodeURIComponent(code)}`; } else { window.location.href = `virality://oauth/callback?error=${encodeURIComponent(error || 'unknown')}`; }
+</script>
+</head>
+<body><h1>Processing...</h1></body>
+</html>
